@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Datenschutzerklärung — D-Ticket Wallet (Hicken IT)</title>
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">H</span>
+        <span>Hicken IT</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../../index.html">Startseite</a>
+        <a href="../support/">Support</a>
+        <a href="../../impressum.html">Impressum</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="legal-card">
+      <h1>Datenschutzerklärung für D-Ticket Wallet</h1>
+      <p style="color:#475569;font-size:.92rem">
+        <strong>Stand:</strong> November 2026<br />
+        <strong>Verantwortlicher:</strong> Hicken IT, Inhaber: Fynn Hicken, Narzissenstraße 2b, 26639 Wiesmoor<br />
+        <strong>E-Mail:</strong> <a href="mailto:fynn@hicken-it.info">fynn@hicken-it.info</a> · <strong>Telefon:</strong> <a href="tel:+4915255849345">0152 55849345</a>
+      </p>
+
+      <h2>Kurzfassung</h2>
+      <p>
+        D-Ticket Wallet funktioniert zu 100&nbsp;% offline. Es existieren keine Server, keine Analyse-Tools, kein Tracking und keine Weitergabe von Daten. Ihre Daten verlassen Ihr iPhone zu keinem Zeitpunkt.
+      </p>
+
+      <h2>1. Grundsatz der lokalen On-Device-Verarbeitung</h2>
+      <p>Die App „D-Ticket Wallet“ wurde nach den Prinzipien „Privacy by Design“ und „Privacy by Default“ entwickelt:</p>
+      <ul>
+        <li><strong>Keine Internetverbindung:</strong> Die Kernfunktionen der App (Bildanalyse, Barcode-Extraktion, Pass-Erstellung und Signierung) benötigen und verwenden keine Netzwerkverbindung.</li>
+        <li><strong>Keine Server:</strong> Wir betreiben keine Backend-Server, Datenbanken oder Cloud-Dienste.</li>
+        <li><strong>Kein Tracking:</strong> Es sind keinerlei Tracking-Bibliotheken, Analysedienste (z.&nbsp;B. Firebase, Google Analytics) oder Werbenetzwerke eingebunden.</li>
+        <li><strong>Keine Registrierung:</strong> Zur Nutzung der App ist kein Benutzerkonto erforderlich.</li>
+      </ul>
+
+      <h2>2. Zugriff auf Fotos und Bildverarbeitung</h2>
+      <ul>
+        <li>Der Fotozugriff erfolgt über den sicheren, systemeigenen Bildauswahldialog von iOS (<code>PhotosPicker</code>). Die App erhält ausschließlich Zugriff auf das eine Foto, das Sie aktiv auswählen.</li>
+        <li>Die optische Erkennung (OCR) und das Dekodieren des Aztec-Barcodes erfolgen ausschließlich im lokalen Arbeitsspeicher Ihres iPhones mithilfe der Apple-Systemframeworks Vision und CoreImage.</li>
+        <li>Das Foto wird nicht dauerhaft in der App gespeichert und unmittelbar nach dem Auslesen aus dem flüchtigen Speicher verworfen.</li>
+      </ul>
+
+      <h2>3. Erstellung und Signierung des Apple Wallet Passes</h2>
+      <ul>
+        <li>Die Umwandlung der Ticketdaten in eine Pass-Datei (<code>.pkpass</code>) sowie die kryptografische Signierung (PKCS#7 / CMS) erfolgen vollständig auf Ihrem Gerät.</li>
+        <li>Die erstellte Pass-Datei wird über die offizielle PassKit-Schnittstelle von Apple direkt in Ihre persönliche Apple Wallet App importiert.</li>
+      </ul>
+
+      <h2>4. Rechte der Betroffenen</h2>
+      <p>
+        Da wir keine personenbezogenen Daten auf externen Servern speichern oder verarbeiten, liegen bei uns keine personenbezogenen Daten vor, die eingesehen, berichtigt, gesperrt oder gelöscht werden könnten. Sie haben jederzeit die vollständige Kontrolle über Ihre Daten, indem Sie erstellte Pässe aus Apple Wallet löschen oder die App deinstallieren. Bei Fragen erreichen Sie uns unter <a href="mailto:fynn@hicken-it.info">fynn@hicken-it.info</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© Hicken IT</span>
+      <div class="footer-links">
+        <a href="../../index.html">Startseite</a>
+        <a href="../../impressum.html">Impressum</a>
+        <a href="../../datenschutz.html">Datenschutz (Website)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

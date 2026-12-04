@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JadePOS – Datenschutzerklärung &amp; Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      background: #171c26;
+      color: #fff;
+      padding: 28px 32px;
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.7rem;
+    }
+    header p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .lang-nav a {
+      color: #fff;
+      background: rgba(255,255,255,0.14);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-nav a:hover { background: rgba(255,255,255,0.24); }
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 30px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      margin-top: 0;
+      color: var(--accent);
+      font-size: 1.3rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    h3 {
+      margin-top: 22px;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>JadePOS – Datenschutzerklärung &amp; Privacy Policy</h1>
+      <p>Gültig für die JadePOS iPad- und iPhone-App sowie die Kassenserver-Software (B2B-Kassensystem &amp; mobiles Backoffice)</p>
+      <div class="lang-nav">
+        <a href="#de">Deutsch</a>
+        <a href="#en">English</a>
+        <a href="support.html">Support &amp; Hilfe</a>
+        <a href="#support">Kontakt</a>
+      </div>
+    </header>
+
+    <section class="card" id="de">
+      <h2>Datenschutzerklärung (Deutsch)</h2>
+      <p class="meta">Stand: Dezember 2026</p>
+
+      <h3>1. Verantwortlicher</h3>
+      <p>
+        Anbieter der App und der Kassenserver-Software <strong>JadePOS</strong>:<br />
+        Hicken IT (Inhaber: Fynn Hicken), Narzissenstraße 2b, 26639 Wiesmoor<br />
+        E-Mail: <a href="mailto:fynn@hicken-it.info">fynn@hicken-it.info</a>
+      </p>
+      <p>
+        Für die Kassen-, Beleg-, Kunden- und Mitarbeiterdaten, die ein Betrieb mit JadePOS verarbeitet, ist der
+        jeweilige Betrieb verantwortlich. Er betreibt den Kassenserver selbst (z.&nbsp;B. auf einem Raspberry Pi vor Ort).
+      </p>
+
+      <h3>2. Grundsatz: Keine zentrale Datenerhebung durch den Entwickler</h3>
+      <p>
+        JadePOS ist eine im Betrieb selbst betriebene Kassen- und Backoffice-Software (B2B).
+        Der Entwickler betreibt keine Tracking-, Analyse- oder Werbeserver und speichert keine
+        Kassen-, Artikel- oder Umsatzdaten der Betriebe auf eigenen Systemen.
+        Ausnahmen sind ausschließlich die Lizenzprüfung und die Update-Prüfung (Abschnitt&nbsp;8).
+      </p>
+
+      <h3>3. Kommunikation mit dem Kassenserver des Betriebs</h3>
+      <p>
+        Artikel-, Bestell-, Kassenjournal-, Lager-, Tisch-, Reservierungs- und Einstellungsdaten werden ausschließlich
+        zwischen der App und dem vom Betrieb eingerichteten Kassenserver übertragen. Dabei übermittelt die App außerdem
+        eine zufällig erzeugte Geräte-ID und einen Gerätenamen, damit der Betrieb seine Geräte im Backoffice verwalten kann.
+      </p>
+
+      <h3>4. Lokale Speicherung auf dem Gerät</h3>
+      <ul>
+        <li><strong>Offline-Betrieb:</strong> Artikeldaten und noch nicht übertragene Offline-Belege werden verschlüsselt
+          (iOS-Dateischutz) auf dem Gerät gespeichert, bis wieder eine Serververbindung besteht. Diese Dateien sind von
+          iCloud-/Geräte-Backups ausgeschlossen.</li>
+        <li><strong>PIN-Prüfwerte:</strong> Für die Anmeldung ohne Serververbindung werden gesalzene Prüfwerte
+          (PBKDF2-HMAC-SHA256) der Bediener-PINs im iOS-Schlüsselbund gespeichert, nicht die PINs selbst.</li>
+        <li><strong>Server-Zugangsdaten</strong> liegen im iOS-Schlüsselbund.</li>
+      </ul>
+
+      <h3>5. Face ID / Touch ID (iPhone, optional)</h3>
+      <p>
+        Ein Admin kann festlegen, dass genau ein Bediener ein bestimmtes iPhone per Face ID oder Touch ID entsperren darf.
+        Die biometrische Prüfung erfolgt ausschließlich durch iOS; JadePOS erhält und speichert keine biometrischen Daten.
+        Die PIN dieses Bedieners wird dafür im iOS-Schlüsselbund des iPhones gespeichert. An den Kassenserver des Betriebs
+        werden Geräte-ID, Gerätename und die Zuordnung zum Bediener übermittelt, damit der Betrieb sie im Backoffice
+        sehen und zurücksetzen kann.
+      </p>
+
+      <h3>6. Mitteilungen (Push, optional)</h3>
+      <p>
+        Wenn Mitteilungen erlaubt werden, übermittelt die App ein Geräte-Token und den Gerätenamen an den Kassenserver
+        des Betriebs. Der Kassenserver versendet Mitteilungen (z.&nbsp;B. zu Zahlungen oder Bestellungen) über den
+        Apple Push Notification Service (Apple Inc.).
+      </p>
+
+      <h3>7. Dienste, die der Betrieb optional einbindet</h3>
+      <p>Folgende Dienste werden nur genutzt, wenn der Betrieb sie selbst einrichtet; die Verarbeitung erfolgt dann im Auftrag bzw. nach den Bedingungen des jeweiligen Anbieters mit dem Betrieb:</p>
+      <ul>
+        <li><strong>SumUp (Kartenzahlung):</strong> Zahlungs-, Händler- und Gerätedaten werden über das SumUp iOS SDK bzw. die
+          SumUp-Schnittstelle direkt mit der SumUp Limited ausgetauscht, siehe
+          <a href="https://www.sumup.com/de-de/datenschutzbestimmungen/" target="_blank" rel="noopener">Datenschutz von SumUp</a>.
+          JadePOS speichert keine vollständigen Karten- oder Kontodaten.</li>
+        <li><strong>fiskaly (Technische Sicherheitseinrichtung, TSE):</strong> Zur Erfüllung der KassenSichV überträgt der
+          Kassenserver Transaktionsdaten an die Cloud-TSE der fiskaly GmbH.</li>
+        <li><strong>Datensicherung:</strong> Optional sichert der Kassenserver verschlüsselte Backups in ein vom Betrieb
+          verbundenes Dropbox- oder Google-Drive-Konto.</li>
+        <li><strong>Kundendisplay:</strong> Die Anzeige von Warenkorb und Summe auf einem am iPad angeschlossenen Monitor
+          erfolgt rein lokal; dabei werden keine Daten übertragen.</li>
+        <li><strong>Abholanzeige:</strong> Die öffentliche Abholanzeige des Kassenservers zeigt nur Abholnummern und
+          Wartezeiten, keine Namen oder Artikel.</li>
+      </ul>
+
+      <h3>8. Lizenz- und Update-Prüfung des Kassenservers</h3>
+      <p>
+        Der Kassenserver ruft regelmäßig (beim Öffnen der Kasse und täglich) seine Lizenzdatei aus einem
+        Lizenz-Verzeichnis des Entwicklers bei GitHub (GitHub Inc., USA) ab und prüft auf Software-Updates.
+        Dabei werden die IP-Adresse des Betriebs und ein SHA-256-Hashwert der Hardware-Seriennummer des Kassenservers
+        an GitHub übermittelt. Kassen-, Umsatz- oder Personendaten werden dabei nicht übertragen.
+      </p>
+      <p>
+        Die Lizenzdatei enthält eine Kundennummer, einen SHA-256-Hashwert der Hardware-Seriennummer, die Laufzeit und
+        die gebuchten Funktionen, aber keinen Namen des Betriebs. Die Zuordnung der Kundennummer zum Betrieb kennt nur
+        der Entwickler; er verwaltet sie zur Durchführung des Lizenzvertrags (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO).
+      </p>
+
+      <h3>9. Verwendete Geräteberechtigungen</h3>
+      <ul>
+        <li><strong>Lokales Netzwerk:</strong> Verbindung zum Kassenserver und zu ESC/POS-Bondruckern im WLAN/LAN.</li>
+        <li><strong>Bluetooth:</strong> Verbindung zu SumUp-Kartenterminals.</li>
+        <li><strong>Standort (während der Nutzung):</strong> Vom SumUp SDK bei Kartenzahlungen erforderlich.</li>
+        <li><strong>Kamera (optional):</strong> Vom SumUp SDK zum Scannen von Codes bei der Einrichtung.</li>
+        <li><strong>Face ID / Touch ID (optional):</strong> Schnelle Anmeldung am iPhone (Abschnitt&nbsp;5).</li>
+        <li><strong>Mitteilungen (optional):</strong> Hinweise zu Zahlungen und Bestellungen (Abschnitt&nbsp;6).</li>
+        <li><strong>USB-Zubehör (optional):</strong> Direkt angeschlossene MFi-Bondrucker.</li>
+      </ul>
+
+      <h3>10. Kein Tracking &amp; keine Werbung</h3>
+      <p>
+        Die App verwendet keine Werbe-IDs (IDFA), kein Cross-App-Tracking und keine Analyse-SDKs Dritter.
+      </p>
+
+      <h3>11. Rechte betroffener Personen</h3>
+      <p>
+        Betroffene Personen haben nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der
+        Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Aufsichtsbehörde.
+        Anfragen zu Beleg-, Kunden- oder Mitarbeiterdaten richten Sie bitte direkt an den jeweiligen Betrieb; für Fragen
+        zur App, zur Lizenzprüfung oder zu dieser Erklärung an <a href="mailto:fynn@hicken-it.info">fynn@hicken-it.info</a>.
+      </p>
+    </section>
+
+    <section class="card" id="en">
+      <h2>Privacy Policy (English)</h2>
+      <p class="meta">Last updated: December 2026</p>
+
+      <h3>1. Controller / Developer</h3>
+      <p>
+        The <strong>JadePOS</strong> app and POS server software are provided by:<br />
+        Hicken IT (Inhaber: Fynn Hicken), Narzissenstraße 2b, 26639 Wiesmoor<br />
+        Email: <a href="mailto:fynn@hicken-it.info">fynn@hicken-it.info</a>
+      </p>
+      <p>
+        Each merchant is the controller for the sales, receipt, customer and employee data it processes with JadePOS.
+        The merchant operates the POS server itself (e.g. on an on-premise Raspberry Pi).
+      </p>
+
+      <h3>2. No Central Data Collection by the Developer</h3>
+      <p>
+        JadePOS is self-hosted B2B point-of-sale and backoffice software. The developer runs no tracking, analytics or
+        advertising servers and does not store merchants' sales, product or revenue data on its own systems. The only
+        exceptions are the license and update checks (section&nbsp;8).
+      </p>
+
+      <h3>3. Communication with the Merchant's POS Server</h3>
+      <p>
+        Product, order, journal, inventory, table, reservation and settings data are exchanged only between the app and
+        the POS server set up by the merchant. The app also sends a randomly generated device ID and a device name so the
+        merchant can manage its devices in the backoffice.
+      </p>
+
+      <h3>4. Local Storage on the Device</h3>
+      <ul>
+        <li><strong>Offline mode:</strong> product data and receipts not yet transmitted are stored encrypted (iOS data
+          protection) on the device until the server is reachable again, and are excluded from iCloud/device backups.</li>
+        <li><strong>PIN verifiers:</strong> salted verifiers (PBKDF2-HMAC-SHA256) of staff PINs are kept in the iOS
+          Keychain for offline sign-in; the PINs themselves are not stored for this purpose.</li>
+        <li><strong>Server credentials</strong> are kept in the iOS Keychain.</li>
+      </ul>
+
+      <h3>5. Face ID / Touch ID (iPhone, optional)</h3>
+      <p>
+        An admin can allow exactly one staff member to unlock a specific iPhone with Face ID or Touch ID. Biometric
+        matching is performed solely by iOS; JadePOS never receives or stores biometric data. That staff member's PIN is
+        stored in the iPhone's Keychain. The device ID, device name and the staff assignment are sent to the merchant's
+        POS server so the merchant can view and reset it in the backoffice.
+      </p>
+
+      <h3>6. Notifications (Push, optional)</h3>
+      <p>
+        If notifications are allowed, the app sends a device token and the device name to the merchant's POS server,
+        which delivers notifications (e.g. about payments or orders) via the Apple Push Notification service (Apple Inc.).
+      </p>
+
+      <h3>7. Services Optionally Enabled by the Merchant</h3>
+      <p>These services are used only if the merchant sets them up; processing then takes place under the terms agreed between the merchant and the provider:</p>
+      <ul>
+        <li><strong>SumUp (card payments):</strong> payment, merchant and device data are exchanged directly with SumUp
+          Limited via the SumUp iOS SDK or API, see
+          <a href="https://www.sumup.com/privacy/" target="_blank" rel="noopener">SumUp's Privacy Policy</a>.
+          JadePOS does not store full card or account data.</li>
+        <li><strong>fiskaly (technical security system, TSE):</strong> to comply with German fiscal law (KassenSichV), the
+          POS server transmits transaction data to fiskaly GmbH's cloud TSE.</li>
+        <li><strong>Backups:</strong> the POS server can store encrypted backups in a Dropbox or Google Drive account
+          connected by the merchant.</li>
+        <li><strong>Customer display:</strong> showing the cart and total on a monitor attached to the iPad happens
+          entirely locally; no data is transmitted.</li>
+        <li><strong>Pickup display:</strong> the public pickup display shows only pickup numbers and waiting times, no
+          names or items.</li>
+      </ul>
+
+      <h3>8. License and Update Checks of the POS Server</h3>
+      <p>
+        The POS server regularly (when a register is opened and daily) retrieves its license file from the developer's
+        license repository on GitHub (GitHub Inc., USA) and checks for software updates. This transmits the merchant's IP
+        address and a SHA-256 hash of the server's hardware serial number to GitHub. No sales, revenue or personal data
+        are transmitted.
+      </p>
+      <p>
+        The license file contains a customer number, a SHA-256 hash of the hardware serial number, the term and the
+        licensed features, but no business name. Only the developer knows which merchant a customer number belongs to
+        and manages this mapping to perform the license agreement (Art.&nbsp;6(1)(b) GDPR).
+      </p>
+
+      <h3>9. Device Permissions</h3>
+      <ul>
+        <li><strong>Local Network:</strong> connects to the POS server and ESC/POS receipt printers on the merchant's LAN.</li>
+        <li><strong>Bluetooth:</strong> connects to SumUp card readers.</li>
+        <li><strong>Location (When In Use):</strong> required by the SumUp SDK during card payments.</li>
+        <li><strong>Camera (optional):</strong> used by the SumUp SDK for scanning codes during setup.</li>
+        <li><strong>Face ID / Touch ID (optional):</strong> quick sign-in on iPhone (section&nbsp;5).</li>
+        <li><strong>Notifications (optional):</strong> alerts about payments and orders (section&nbsp;6).</li>
+        <li><strong>USB accessories (optional):</strong> directly connected MFi receipt printers.</li>
+      </ul>
+
+      <h3>10. No Tracking &amp; No Advertising</h3>
+      <p>The app uses no advertising identifiers (IDFA), no cross-app tracking and no third-party analytics SDKs.</p>
+
+      <h3>11. Your Rights</h3>
+      <p>
+        Under the GDPR you have the right of access, rectification, erasure, restriction of processing, data portability
+        and objection, and the right to lodge a complaint with a supervisory authority. Please direct requests about
+        receipt, customer or employee data to the respective merchant; questions about the app, the license check or this
+        policy to <a href="mailto:fynn@hicken-it.info">fynn@hicken-it.info</a>.
+      </p>
+    </section>
+
+    <section class="card" id="support">
+      <h2>Support &amp; Kontakt / Contact</h2>
+      <p>
+        Bei technischen Fragen zur App JadePOS oder Anfragen zum Datenschutz erreichst du uns unter:<br />
+        For technical support or privacy inquiries regarding JadePOS, please contact:<br />
+        <strong>E-Mail:</strong> <a href="mailto:fynn@hicken-it.info">fynn@hicken-it.info</a><br />
+        <a href="support.html">Hilfe &amp; Einrichtung / Help &amp; setup</a>
+      </p>
+    </section>
+
+    <footer>&copy; 2026 JadePOS &ndash; Hicken IT (Inhaber: Fynn Hicken)</footer>
+  </div>
+</body>
+</html>

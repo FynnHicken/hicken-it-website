@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JadePOS – Support &amp; Hilfe</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      background: #171c26;
+      color: #fff;
+      padding: 28px 32px;
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.7rem;
+    }
+    header p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+    .nav {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .nav a {
+      color: #fff;
+      background: rgba(255,255,255,0.14);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .nav a:hover { background: rgba(255,255,255,0.24); }
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 30px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      margin-top: 0;
+      color: var(--accent);
+      font-size: 1.3rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    h3 {
+      margin-top: 20px;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .contact-box {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-top: 12px;
+    }
+    a { color: var(--accent); }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>JadePOS – Support &amp; Technischer Service</h1>
+      <p>Hilfe zur Einrichtung von iPad-Kasse, iPhone-App, Backoffice, Bondruckern, SumUp und Kundendisplay</p>
+      <div class="nav">
+        <a href="#de">Deutsch</a>
+        <a href="#en">English</a>
+        <a href="https://hicken-it.info/jadepos/datenschutz/">Datenschutz / Privacy</a>
+      </div>
+    </header>
+
+    <section class="card" id="de">
+      <h2>Support &amp; Kontakt (Deutsch)</h2>
+      <p class="meta" style="color:#475569;font-size:.9rem">Stand: Dezember 2026</p>
+      <div class="contact-box">
+        <strong>Direkter Support-Kontakt:</strong><br />
+        Anbieter: Hicken IT (Inhaber: Fynn Hicken), Narzissenstraße 2b, 26639 Wiesmoor<br />
+        E-Mail: <a href="mailto:fynn@hicken-it.info">fynn@hicken-it.info</a><br />
+        Reaktionszeit: in der Regel innerhalb von 24 Stunden (werktags)
+      </div>
+
+      <h3>iPad-Kasse</h3>
+      <ul>
+        <li><strong>Server verbinden:</strong> Auf dem Anmelde-Bildschirm auf <em>Server-Zugangsdaten</em> tippen, Backend-URL, Benutzername und Passwort eingeben und mit <em>Verbinden &amp; Synchronisieren</em> bestätigen.</li>
+        <li><strong>Anmelden:</strong> Jeder Bediener meldet sich mit seiner eigenen PIN an. Bediener und ihre Rechte (z.&nbsp;B. Rabatte, Kassenlade, Tische) legt der Betreiber im Backoffice unter <em>Personal</em> fest.</li>
+        <li><strong>Netzwerk-Bondrucker (ESC/POS):</strong> Im Backoffice IP-Adresse und Port (Standard: <code>9100</code>) hinterlegen. iPad und Drucker müssen im selben WLAN/LAN sein; beim ersten Start die iOS-Berechtigung <em>Lokales Netzwerk</em> erlauben.</li>
+        <li><strong>USB-Bondrucker (MFi):</strong> Unterstützte Epson-, Star- oder Bixolon-Drucker per Kabel anschließen und unter <em>Verwaltung → USB-Bondrucker am iPad</em> einschalten.</li>
+        <li><strong>SumUp-Kartenterminal:</strong> Unter <em>Verwaltung → SumUp Kartenterminal</em> Bluetooth und Standort erlauben, mit dem Händlerkonto anmelden und das Terminal koppeln.</li>
+        <li><strong>Kundendisplay (optional):</strong> Monitor per USB-C-HDMI-Adapter, Lightning-AV-Adapter oder AirPlay verbinden und unter <em>Verwaltung → Kundendisplay</em> einschalten. Stage Manager sollte dabei aus sein. Ausgeschaltet zeigt der Monitor wie gewohnt das iPad-Bild.</li>
+        <li><strong>Offline-Modus:</strong> Bei kurzen WLAN-Unterbrechungen kann weiter kassiert werden. Sobald wieder Verbindung besteht, werden die Belege automatisch übertragen.</li>
+      </ul>
+
+      <h3>iPhone-App</h3>
+      <ul>
+        <li><strong>Server verbinden:</strong> Auf dem PIN-Bildschirm oben rechts auf das Zahnrad tippen, Admin-PIN eingeben und unter <em>Server-Verbindung</em> Backend-URL und Zugangsdaten eintragen.</li>
+        <li><strong>Anmelden:</strong> Admins und berechtigte Bediener melden sich mit ihrer PIN an. Admins sehen alle Kacheln, Bediener nur die Funktionen, die im Backoffice für sie freigeschaltet sind (z.&nbsp;B. <em>Bestellen am iPhone</em>).</li>
+        <li><strong>Face ID / Touch ID:</strong> Über das Zahnrad (Admin-PIN) wählt der Admin pro iPhone genau einen Bediener aus; dieser gibt einmal seine PIN ein. Zurücksetzen geht dort oder im Backoffice unter <em>Geräte → iPhones mit Face ID</em>, z.&nbsp;B. wenn ein iPhone verloren geht.</li>
+      </ul>
+
+      <h3>Backoffice &amp; Kassenserver</h3>
+      <ul>
+        <li><strong>Backoffice öffnen:</strong> Im Browser <code>http://&lt;Adresse des Kassenservers&gt;/admin</code> aufrufen.</li>
+        <li><strong>Geräte:</strong> Unter <em>Geräte</em> sind alle iPads mit ihrer Kassennummer sowie weitere Geräte aufgeführt; dort lassen sich Plätze freigeben und Geräte entfernen.</li>
+        <li><strong>Abholanzeige:</strong> Ein Bildschirm mit Browser zeigt unter <code>/display</code> die Abholnummern an.</li>
+        <li><strong>Lizenz:</strong> Den Stand der Lizenz und das Ablaufdatum zeigt das Backoffice unter <em>Einstellungen</em>. Ohne gültige Lizenz läuft die Kasse noch 14 Tage weiter; bitte in dieser Zeit beim Support melden.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="en">
+      <h2>Support &amp; Help (English)</h2>
+      <p class="meta" style="color:#475569;font-size:.9rem">Last updated: December 2026</p>
+      <div class="contact-box">
+        <strong>Direct Support Contact:</strong><br />
+        Developer: Hicken IT (Inhaber: Fynn Hicken), Narzissenstraße 2b, 26639 Wiesmoor<br />
+        Email: <a href="mailto:fynn@hicken-it.info">fynn@hicken-it.info</a><br />
+        Typical response time: within 24 hours on business days
+      </div>
+
+      <h3>iPad Register</h3>
+      <ul>
+        <li><strong>Connect to the POS server:</strong> Tap <em>Server-Zugangsdaten</em> on the sign-in screen, enter the backend URL, username and password, then tap <em>Verbinden &amp; Synchronisieren</em>.</li>
+        <li><strong>Sign-in:</strong> Each staff member signs in with their own PIN. Staff members and their permissions (e.g. discounts, cash drawer, tables) are managed in the backoffice under <em>Personal</em>.</li>
+        <li><strong>Network receipt printers (ESC/POS):</strong> Enter the printer's IP address and port (default <code>9100</code>) in the backoffice. The iPad and printer must be on the same network; allow the <em>Local Network</em> permission when iOS asks.</li>
+        <li><strong>USB receipt printers (MFi):</strong> Connect a supported Epson, Star or Bixolon printer by cable and enable it under <em>Verwaltung → USB-Bondrucker am iPad</em>.</li>
+        <li><strong>SumUp card reader:</strong> Allow Bluetooth and Location, sign in with the merchant account and pair the reader under <em>Verwaltung → SumUp Kartenterminal</em>.</li>
+        <li><strong>Customer display (optional):</strong> Connect a monitor via USB-C HDMI adapter, Lightning AV adapter or AirPlay and enable it under <em>Verwaltung → Kundendisplay</em>. Stage Manager should be off. When disabled, the monitor simply mirrors the iPad.</li>
+        <li><strong>Offline mode:</strong> Checkout keeps working during short network outages; receipts are transmitted automatically once the connection is back.</li>
+      </ul>
+
+      <h3>iPhone App</h3>
+      <ul>
+        <li><strong>Connect to the POS server:</strong> On the PIN screen, tap the gear icon (top right), enter the admin PIN and fill in the backend URL and credentials under <em>Server-Verbindung</em>.</li>
+        <li><strong>Sign-in:</strong> Admins and authorized staff sign in with their PIN. Admins see all tiles; staff see only the functions enabled for them in the backoffice (e.g. <em>Bestellen am iPhone</em>).</li>
+        <li><strong>Face ID / Touch ID:</strong> Via the gear icon (admin PIN), the admin picks exactly one staff member per iPhone, who enters their PIN once. It can be reset there or in the backoffice under <em>Geräte → iPhones mit Face ID</em>, e.g. if an iPhone is lost.</li>
+      </ul>
+
+      <h3>Backoffice &amp; POS Server</h3>
+      <ul>
+        <li><strong>Open the backoffice:</strong> Browse to <code>http://&lt;POS server address&gt;/admin</code>.</li>
+        <li><strong>Devices:</strong> <em>Geräte</em> lists all iPads with their register number and other devices; slots can be freed and devices removed there.</li>
+        <li><strong>Pickup display:</strong> Any screen with a browser can show pickup numbers at <code>/display</code>.</li>
+        <li><strong>License:</strong> License status and expiry date are shown in the backoffice under <em>Einstellungen</em> (settings). Without a valid license the register keeps working for 14 days; please contact support within that time.</li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 JadePOS &ndash; Hicken IT (Inhaber: Fynn Hicken) &middot;
+      <a href="https://hicken-it.info/jadepos/datenschutz/">Datenschutz / Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
